@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1, h3{
+    color: white;
+}
+
+h1{
+    font-family: "Raleway", sans-serif;
+    font-weight: 800;
+}
+
+h3{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-areas:
+        "burger"
+        "sushi"
+        "sause"
+        "chicken"
+        "plate";
+    grid-template-columns: 1fr;
+    gap: 1px;
+}
+
+.burger{
+    grid-area: burger;
+    min-height: 200px;
+    background-image: url(images/burger.jpg);
+    position: relative;
+    padding: 10px;
+    background-color: red;
+    background-size: cover;
+    background-position: center;
+}
+.sushi{
+    grid-area: sushi;
+    background-image: url(images/sushi.jpg);
+    position: relative;
+    min-height: 90px;
+    padding: 10px;
+    position: relative;
+    background-color: aliceblue;
+    background-size: cover;
+    background-position: center;
+}
+.sause{
+    grid-area: sause;
+    background-image: url(images/sause.jpg);
+    position: relative;
+    min-height: 90px;
+    padding: 10px;
+    position: relative;
+    background-color: crimson;
+    background-size: cover;
+    background-position: center;
+}
+.chicken{
+    grid-area: chicken;
+    background-image: url(images/chicken.jpg);
+    position: relative;
+    min-height: 90px;
+    padding: 10px;
+    position: relative;
+    background-color: burlywood;
+    background-size: cover;
+    background-position: center;
+}
+.plate{
+    grid-area: plate;
+    background-image: url(images/plate.jpg);
+    position: relative;
+    min-height: 90px;
+    padding: 10px;
+    position: relative;
+    background-color: darkgreen;
+    background-size: cover;
+    background-position: center;
+}
+
+@media (min-width: 768px) {
+    .grid-container {
+        grid-template-columns: 50% 50%;
+        grid-template-areas:
+            "burger  burger"
+            "sushi chicken"
+            "sause     plate"
+    }
+    .burger{
+        min-height: 250px;
+        padding: 20px;
+        position: relative;
+    }
+    .sushi{
+        min-height: 150px;
+        padding: 20px;
+        position: relative;
+    }
+    .sause{
+        min-height: 150px;
+        padding: 20px;
+        position: relative;
+    }
+    .chicken{
+        min-height: 150px;
+        padding: 20px;
+        position: relative;
+    }
+    .plate{
+        min-height: 150px;
+        padding: 20px;
+        position: relative;
+    }
+
+    .DHB{
+        font-size: 36px;
+    }
+
+    .comment{
+        padding: 20px;
+    }
+    .headline{
+        position: absolute;
+        bottom: 0;
+        padding: 20px;
+        font-size: 22px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .grid-container {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+            "burger  sushi  chicken"
+            "burger sause plate"
+    }
+    .burger{
+        min-height: 400px;
+        padding: 20px;
+        position: relative;
+    }
+    .sushi{
+        min-height: 200px;
+        padding: 20px;
+        position: relative;
+    }
+    .sause{
+        min-height: 200px;
+        padding: 20px;
+        position: relative;
+    }
+    .chicken{
+        min-height: 200px;
+        padding: 20px;
+        position: relative;
+    }
+    .plate{
+        min-height: 200px;
+        padding: 20px;
+        position: relative;
+    }
+
+    .comment{
+        padding: 20px;
+    }
+    .DHB{
+        font-size: 48px;
+    }
+    .headline{
+        position: absolute;
+        bottom: 0;
+        padding: 20px;
+        font-size: 28px;
+    }
+}
+
+.comment{
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 10px;
+}
+
+.DHB{
+    position: absolute;
+    bottom: 0;
+    padding: 10px;
+}
+
+.headline{
+    position: absolute;
+    bottom: 0;
+    padding: 10px;
+    font-size: 18px;
+}
